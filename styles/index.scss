@@ -1,0 +1,116 @@
+$primary: #71A533;
+$secondary: #4E6D3C;
+$forest: #57913C;
+$olivine: #96BA87;
+$tea: #CADDB0;
+$panda: #87BB7D;
+
+html, body {
+  background-color: $panda;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: $secondary;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background-color: $forest;
+  padding: 1rem;
+  a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    &:hover {
+      color: $tea;
+
+    }
+  }
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 2rem 4rem;
+  background-color: $tea;
+  .hero-text {
+    h1 {
+      font-size: 3rem;
+      color: $secondary;
+    }
+    h3 {
+      font-size: 1.5rem;
+      color: $forest;
+    }
+    p {
+      margin-bottom: 1rem;
+    }
+    button {
+      background-color: $primary;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      color: white;
+      font-size: 1rem;
+      border-radius: 8px;
+      border: 5px dashed $secondary;
+      cursor: pointer;
+      &:hover {
+        background-color: $forest;
+      }
+    }
+  }
+  .hero-img img {
+    width: 100%;
+    border-radius: 12px;
+  }
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  padding: 3rem 4rem;
+  background-color: $olivine;
+  .info-card {
+    background: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    i {
+      font-size: 2rem;
+      color: $primary;
+      margin-bottom: 0.5rem;
+    }
+    &:hover {
+      background-color: $tea;
+ 
+    }
+  }
+}
+
+
+.fa-paw {
+  font-size: 100px;
+}
+
+footer {
+  background-color: $forest;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  a {
+    color: white;
+    margin: 0 0.5rem;
+    text-decoration: none;
+    &:hover {
+      color: $panda;
+    }
+  }
+}
+

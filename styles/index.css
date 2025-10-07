@@ -1,0 +1,103 @@
+html, body {
+  background-color: #87BB7D;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: #4E6D3C;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background-color: #57913C;
+  padding: 1rem;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  color: #CADDB0;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 2rem 4rem;
+  background-color: #CADDB0;
+}
+.hero .hero-text h1 {
+  font-size: 3rem;
+  color: #4E6D3C;
+}
+.hero .hero-text h3 {
+  font-size: 1.5rem;
+  color: #57913C;
+}
+.hero .hero-text p {
+  margin-bottom: 1rem;
+}
+.hero .hero-text button {
+  background-color: #71A533;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 5px dashed #4E6D3C;
+  cursor: pointer;
+}
+.hero .hero-text button:hover {
+  background-color: #57913C;
+}
+.hero .hero-img img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  padding: 3rem 4rem;
+  background-color: #96BA87;
+}
+.info-grid .info-card {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.info-grid .info-card i {
+  font-size: 2rem;
+  color: #71A533;
+  margin-bottom: 0.5rem;
+}
+.info-grid .info-card:hover {
+  background-color: #CADDB0;
+}
+
+.fa-paw {
+  font-size: 100px;
+}
+
+footer {
+  background-color: #57913C;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+footer a {
+  color: white;
+  margin: 0 0.5rem;
+  text-decoration: none;
+}
+footer a:hover {
+  color: #87BB7D;
+}/*# sourceMappingURL=index.css.map */
